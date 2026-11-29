@@ -21,11 +21,11 @@
     "dist"
   ],
   "dependencies": {
-    "dependency-cruiser": "^18.7.2",
+    "dependency-cruiser": "^18.9.0",
     "ts-morph": "^28.0.0",
     "typescript": "~6.0.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.11"
   }
 }
